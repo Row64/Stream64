@@ -1,7 +1,7 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from include.stream64 import stream64
+from stream64.stream64 import stream64
 
 # Loop CREATE an entire table per update - demo: http://localhost/dash/examples/fleet
 async def msg_loop():

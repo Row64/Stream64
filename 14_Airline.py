@@ -1,8 +1,8 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from include.stream64 import stream64
-from include.flights import flights
+from stream64.stream64 import stream64
+from stream64.flights import flights
 
 # CREATE flight pos: http://localhost/dash/examples/flights
 async def msg_loop():

@@ -1,8 +1,8 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from include.stream64 import stream64
-from include.robot import robot
+from stream64.stream64 import stream64
+from stream64.robot import robot
 
 # http://localhost/dash/stream/robot-factory
 async def msg_loop():
