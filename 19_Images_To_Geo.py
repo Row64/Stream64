@@ -1,6 +1,6 @@
 import asyncio as asyn
 import websockets as ws
-from include.stream64 import stream64
+from stream64.stream64 import stream64
 import os
 
 # http://localhost/dash/stream/interstate
@@ -8,7 +8,7 @@ async def msg_loop():
     s64 = stream64("ws://localhost:9002?login=api")
     imgBuf = []
     for i in range(0,11):
-        ipath =s64.get_folder() + "/include/Interstate/Interstate_"+str(i).zfill(2)+".png"
+        ipath =s64.get_folder() + "/stream64/Interstate/Interstate_"+str(i).zfill(2)+".png"
         if ( os.path.exists( ipath ) ):
             with open(ipath, 'rb') as f:imgBuf.append(f.read())
         else:return

@@ -1,6 +1,6 @@
 import asyncio as asyn
 import websockets as ws
-from include.stream64 import stream64
+from stream64.stream64 import stream64
 import pandas as pd
 
 # Pandas CREATE a new .ramdb file

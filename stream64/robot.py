@@ -3,9 +3,9 @@ import math
 import numbers
 import math
 from row64tools.bytestream import bytestream as bStream
-from include.geodist import geodist
-from include.geom import geom
-from include.geofence import geofence
+from stream64.geodist import geodist
+from stream64.geom import geom
+from stream64.geofence import geofence
 
 
 class robot(object):
