@@ -1,7 +1,7 @@
 import asyncio as asyn
 import websockets as ws
-from stream64.stream64 import stream64
-from stream64.jetson import jetson
+from row64tools.stream64 import stream64
+from demo.jetson import jetson
 import os
 
 # http://localhost/dash/stream/system-monitor
@@ -24,7 +24,7 @@ async def msg_loop():
 
     imgBuf = []
     for i in range(1,91):
-        ipath =s642.get_folder() + "/stream64/Jetson/JN_0100"+str(i).zfill(2)+".jpg"
+        ipath =s642.get_folder() + "/demo/Jetson/JN_0100"+str(i).zfill(2)+".jpg"
         if ( os.path.exists( ipath ) ) :
             with open(ipath, 'rb') as f:imgBuf.append(f.read())
         else:return

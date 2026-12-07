@@ -1,7 +1,7 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from stream64.motion import motion
+from demo.motion import motion
 
 
 async def publish_loop():

@@ -2,7 +2,7 @@ import asyncio as asyn
 import websockets as ws
 from PIL import Image
 from moviepy import *
-from stream64.stream64 import stream64
+from row64tools.stream64 import stream64
 import os
 import io
 import time
@@ -19,7 +19,7 @@ def video_bytes(in_vfile, in_time, in_format) : # in_format: 'jpeg', 'jpg' or 'p
     
 async def msg_loop():
     s64 = stream64("ws://localhost:9002?login=api")
-    vFile = VideoFileClip( s64.get_folder() + "/stream64/Architecture_Motion.mp4" )
+    vFile = VideoFileClip( s64.get_folder() + "/demo/Architecture_Motion.mp4" )
     async for w in ws.connect(s64.url, ping_interval=None, ping_timeout=None, close_timeout=None):
         try:
             start = time.time()

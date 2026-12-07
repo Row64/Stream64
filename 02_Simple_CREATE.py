@@ -1,6 +1,6 @@
 import asyncio as asyn
 import websockets as ws
-from stream64.stream64 import stream64
+from row64tools.stream64 import stream64
 
 # Use "&v=2" to get debug / diagnostic feedback from the server
 async def single_msg():

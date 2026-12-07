@@ -1,10 +1,10 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from stream64.stream64 import stream64
-from stream64.flights import flights
+from row64tools.stream64 import stream64
+from demo.flights import flights
 
-# CREATE flight pos: http://localhost/dash/examples/flights
+# CREATE flight pos: http://localhost/dash/stream/airline
 async def msg_loop():
     s64 = stream64("ws://localhost:9002?login=api")
     s64.set_output(command="CREATE", db="Stream", table="Flights" )
