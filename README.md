@@ -30,7 +30,7 @@ As an example, the following code is from the `01_Pandas_CREATE` script, which i
 ```
 import asyncio as asyn
 import websockets as ws
-from stream64.stream64 import stream64
+from row64tools.stream64 import stream64
 import pandas as pd
 
 # Pandas CREATE a new .ramdb file

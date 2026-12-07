@@ -1,9 +1,9 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from stream64.stream64 import stream64
+from row64tools.stream64 import stream64
 
-# Loop CREATE an entire table per update - demo: http://localhost/dash/examples/fleet
+# Loop CREATE an entire table per update: http://localhost/dash/examples/fleet
 async def msg_loop():
     s64 = stream64("ws://localhost:9002?login=api&v=2")
     s64.set_output(command="CREATE", db="Examples", table="CarSim")

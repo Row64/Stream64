@@ -1,4 +1,4 @@
-from stream64.email64 import email64
+from row64tools.email64 import email64
 
 # Email config is set up in /opt/row64server/conf/email_config.json
 # This file can be edited manually or through python

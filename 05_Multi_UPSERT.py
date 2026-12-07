@@ -1,9 +1,9 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from stream64.stream64 import stream64
+from row64tools.stream64 import stream64
 
-# UPSERT multi-row lists, with demo: http://localhost/dash/examples/fleet
+# UPSERT multi-row lists: http://localhost/dash/examples/fleet
 async def single_msg():
     s64 = stream64("ws://localhost:9002?login=api&v=2")
     s64.set_output(command="UPSERT", db="Examples", table="CarSim" )

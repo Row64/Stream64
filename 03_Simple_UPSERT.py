@@ -1,7 +1,7 @@
 import asyncio as asyn
 import websockets as ws
 import random
-from stream64.stream64 import stream64
+from row64tools.stream64 import stream64
 
 # UPSERT random pos to demo: http://localhost/dash/examples/fleet
 async def single_msg():

@@ -2,8 +2,7 @@ import os
 import math
 import numbers
 import math
-# from row64tools.bytestream import bytestream as bStream
-from stream64.randlib import randlib
+from row64tools.randlib import randlib
 
 class jetson(object):
     

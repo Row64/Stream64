@@ -1,6 +1,6 @@
 # Send Email Example
 
-from stream64.email64 import email64
+from row64tools.email64 import email64
 
 e64 = email64()
 
